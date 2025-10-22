@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <head>
+    <meta charset="UTF-8" />
+    <title>Limbo</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap/bootstrap.min.css" />
+    <!-- Font -->
+    <link rel="stylesheet" href="./assets/css/font.css" />
+    <!-- Custom -->
+    <link rel="stylesheet" href="./assets/css/index.css" />
+  </head>
+  <body class="d-flex justify-content-center align-items-center">
+    <div
+      class="container d-flex justify-content-between flex-lg-row flex-column"
+    >
+      <div class="config mr-lg-4 mb-2 mb-lg-0">
+        <div class="config-header">
+          <strong class="m-0 p-0">Bet Amount</strong>
+          <span class="balance" id="balance">Balance: $100.00</span>
+        </div>
+        <div class="input-group mt-4">
+          <input
+            type="number"
+            id="betAmount"
+            min="0.01"
+            step="0.01"
+            value="0"
+          />
+          <div
+            class="w-100 d-flex justify-content-between align-items-center mt-3"
+          >
+            <button id="halfBtn">½</button>
+            <button id="doubleBtn">2×</button>
+          </div>
+        </div>
+        <div class="input-group mt-3">
+          <input
+            type="number"
+            id="multiplier"
+            min="1"
+            max="100"
+            step="1"
+            value="2"
+          />
+        </div>
+        <div class="error mt-1" id="error"></div>
+        <button id="betBtn" class="bet-btn mt-2">Bet</button>
+      </div>
+
+      <div class="game ml-lg-2 mt-4 mt-lg-0">
+        <div class="recent-wins mt-lg-1 ml-lg-1" id="recentWins"></div>
+        <div
+          class="multiplier my-5 my-lg-0 pb-4 pt-2 py-lg-0"
+          id="multiplierDisplay"
+        >
+          0.00X
+        </div>
+      </div>
+    </div>
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>

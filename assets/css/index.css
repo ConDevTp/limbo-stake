@@ -1,0 +1,202 @@
+body {
+  background-color: #030b13 !important;
+  color: #fff;
+  margin: 0px !important;
+  padding: 20px !important;
+  min-height: 100vh !important;
+}
+.container {
+  display: flex;
+  max-width: 1100px;
+  padding: 25px;
+  min-height: 725px !important;
+  background: #0f1923 !important;
+  border-radius: 8px !important;
+}
+.config {
+  background: #1a2330;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 28% !important;
+}
+.config-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #b0b9d2;
+}
+.balance {
+  color: #fff;
+}
+input {
+  background: #1e2a36 !important;
+  border-radius: 6px !important;
+}
+#halfBtn,
+#doubleBtn {
+  width: 47% !important;
+  padding: 10px !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+.input-group {
+  display: flex;
+  /* background: #0f172a; */
+  border-radius: 6px;
+  overflow: hidden;
+}
+.input-group input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 10px;
+  outline: none;
+  font-size: 16px;
+}
+#betAmount {
+  background-image: url(../img/coin.svg) !important;
+  background-position: 95% center !important;
+  background-repeat: no-repeat !important;
+  background-size: 20px !important;
+}
+.input-group button {
+  background: #1e2a36;
+  border: none;
+  color: #fff;
+  padding: 0 16px;
+  cursor: pointer;
+  border-left: 1px solid #2c3a47;
+}
+.input-group button:hover {
+  background: #2c3a47;
+}
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  min-height: 16px;
+}
+.bet-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #00e701;
+  color: #000;
+  font-weight: bold;
+}
+.bet-btn:disabled {
+  background: #1f2937;
+  color: #8a929b;
+  cursor: not-allowed;
+}
+
+/* Game area */
+.game {
+  background: #131d29;
+  border: 1px solid #374151 !important;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 69% !important;
+}
+.recent-wins {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.chip {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.chip.win {
+  background: #00e701;
+  color: #000;
+}
+.chip.lose {
+  background: #444;
+  color: #fff;
+}
+.multiplier {
+  font-size: 90px;
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes fadePulse {
+  0% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+}
+
+.pulsing {
+  animation: fadePulse 0.6s ease-in-out infinite;
+}
+
+* {
+  outline: none !important;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@media screen and (max-width: 992px) {
+  .config,
+  .game {
+    width: 100% !important;
+  }
+
+  .multiplier {
+    font-size: 13vw !important;
+    font-weight: bolder !important;
+  }
+
+  .container {
+    min-height: auto !important;
+    border-radius: 10px !important;
+  }
+
+  * {
+    font-size: 14px !important;
+  }
+
+  .chip {
+    border-radius: 15px !important;
+    font-size: 12px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+
+  .recent-wins {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+}
